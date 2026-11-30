@@ -1,0 +1,19 @@
+{
+  "name": "last-war-guide",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "last-war-notifications",
+      "database_id": "3090d06e-95de-465c-b5c0-f068c3c93533"
+    }
+  ]
+}
