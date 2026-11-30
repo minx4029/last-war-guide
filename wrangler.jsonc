@@ -17,5 +17,8 @@
       "database_id": "3090d06e-95de-465c-b5c0-f068c3c93533"
     }
   ],
-  "workers_dev": true
+  "workers_dev": true,
+  "vars": {
+    "VAPID_PUBLIC_KEY": "BCdXBucFAulunYhIEJFkOBeoN9yIWNMQJPSP9DukDUp7VlBbIVVdpVwaWGIxdHmYJZphFg4BEtOsoXW2s-VzxsQ"
+  }
 }
