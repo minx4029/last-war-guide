@@ -1,0 +1,1 @@
+self.addEventListener('push',e=>{let p={};try{p=e.data.json()}catch{}e.waitUntil(self.registration.showNotification(p.title||'LAST WAR GUIDE',{body:p.body||'Test notification',icon:'/app-icon.svg',data:{url:'/'}}))});self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(clients.openWindow('/'))});
