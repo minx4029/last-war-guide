@@ -6,8 +6,7 @@
     "directory": ".",
     "binding": "ASSETS",
     "run_worker_first": [
-      "/api/*",
-      "/keygen"
+      "/api/*"
     ]
   },
   "d1_databases": [
@@ -20,5 +19,11 @@
   "workers_dev": true,
   "vars": {
     "VAPID_PUBLIC_KEY": "BCdXBucFAulunYhIEJFkOBeoN9yIWNMQJPSP9DukDUp7VlBbIVVdpVwaWGIxdHmYJZphFg4BEtOsoXW2s-VzxsQ"
-  }
+  },
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  },
+  "keep_vars": true
 }
