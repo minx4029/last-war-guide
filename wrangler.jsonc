@@ -25,5 +25,12 @@
       "* * * * *"
     ]
   },
-  "keep_vars": true
+  "keep_vars": true,
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  }
 }
