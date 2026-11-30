@@ -1,1 +1,17 @@
-{"name":"LAST WAR GUIDE","short_name":"Last War","start_url":"/","scope":"/","display":"standalone","background_color":"#0c1420","theme_color":"#101c2b","icons":[{"src":"/app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{
+  "name": "LAST WAR GUIDE",
+  "short_name": "LW Guide",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0c1420",
+  "theme_color": "#101c2b",
+  "icons": [
+    {
+      "src": "/1B95CF23-BE7F-4786-A2D1-3EFB856DEB03.png",
+      "sizes": "4294967295x4294967295",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
